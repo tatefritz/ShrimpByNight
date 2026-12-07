@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class SurvivalTimer : MonoBehaviour
+public class WinScript : MonoBehaviour
 {
     [Header("UI Reference")]
     [Tooltip("Drag your UI Image GameObject here.")]
@@ -26,23 +26,9 @@ public class SurvivalTimer : MonoBehaviour
         }
     }
 
-    void Update()
+    public void TriggerSurvival()
     {
-        // Stop counting once they have already survived
-        if (hasSurvived) return;
-
-        // Count up time
-        timer += Time.deltaTime;
-
-        // Check if 60 seconds have passed
-        if (timer >= survivalTimeRequired)
-        {
-            TriggerSurvival();
-        }
-    }
-
-    void TriggerSurvival()
-    {
+		if (hasSurvived == false) {
         hasSurvived = true;
 
         // Show the PNG image
@@ -50,10 +36,6 @@ public class SurvivalTimer : MonoBehaviour
         {
             victoryImage.SetActive(true);
         }
-
-        // Optional: Uncomment below if you want to pause the game when they win
-        // Time.timeScale = 0f;
-        
-        Debug.Log("Player survived for 60 seconds!");
+		}
     }
 }
