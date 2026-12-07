@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class WaterCapacity : MonoBehaviour
 {
@@ -58,8 +59,9 @@ public class WaterCapacity : MonoBehaviour
 		waterBar.SetHydration(currentWater);
 		if (currentWater <= 0)
 		{
-			return;
+			SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
 		}
+
 		//Debug.Log("CurrentWater: " +  currentWater);
 	}
 	

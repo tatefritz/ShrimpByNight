@@ -14,11 +14,6 @@ public class DetectionScript : MonoBehaviour
         playerCollider = player.GetComponent<Collider2D>();
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 
     private void OnTriggerStay2D(Collider2D playerCollider)
     {
