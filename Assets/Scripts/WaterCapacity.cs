@@ -3,9 +3,9 @@ using UnityEngine.InputSystem;
 
 public class WaterCapacity : MonoBehaviour
 {
-	private float maxWater = 100f;
+	[SerializeField] private float maxWater = 100f;
 	private float currentWater;
-	private float leak = 2f;
+	[SerializeField] private float leak = 2f;
 	private InputSystem_Actions playerAbsorb;
 	private InputAction absorb;
 
@@ -19,7 +19,7 @@ public class WaterCapacity : MonoBehaviour
 		playerWater = GameObject.FindWithTag("Player").GetComponent<WaterCapacity>();
 		waterTexture = GameObject.FindWithTag("WaterAura").GetComponent<SpriteRenderer>();
 		waterBar = GameObject.FindWithTag("HydrationUI").GetComponent<HydrationBar>();
-
+		waterBar.setMaxHydration(maxWater);
 	}
 
 	private void OnEnable()

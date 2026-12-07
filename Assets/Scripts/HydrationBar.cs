@@ -50,4 +50,9 @@ public class HydrationBar : MonoBehaviour
 		CurrentHydration = value;
 		UpdateHydrationBar();
 	}
+
+	public void setMaxHydration(float value)
+	{
+		maxHydration = value;
+	}
 }

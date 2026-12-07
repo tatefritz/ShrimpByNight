@@ -10,7 +10,6 @@ public class WinScript : MonoBehaviour
     [Tooltip("Time in seconds the player needs to survive.")]
     public float survivalTimeRequired = 60f;
 
-    private float timer = 0f;
     private bool hasSurvived = false;
 
     void Start()
