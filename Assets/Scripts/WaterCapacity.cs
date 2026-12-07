@@ -78,6 +78,11 @@ public class WaterCapacity : MonoBehaviour
 		}
 	}
 
+	public void setLeak(float value)
+	{
+		leak = value;
+	}
+
 	public void OnTriggerStay2D(Collider2D other)
 	{
 		// Check if we hit an enemy, if we need water, and if we are absorbing.
